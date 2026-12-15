@@ -1,0 +1,18 @@
+[project]
+name = "django-docker"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "django>=6.1.1",
+    "gunicorn>=26.2.0",
+    "psycopg[binary]>=3.3.5",
+]
+
+[project.scripts]
+django-docker = "django_docker:main"
+
+[build-system]
+requires = ["uv_build>=0.12.15,<0.13.0"]
+build-backend = "uv_build"
